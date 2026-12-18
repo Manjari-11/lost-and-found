@@ -14,4 +14,4 @@ export const firebaseConfig = {
 
 // ===== STEP 6 (EXTRA): SWITCH ON AI PHOTO MATCHING =====
 // Change false to true AFTER you add GEMINI_API_KEY in Vercel and redeploy.
-export const AI_MATCHING = false;
+export const AI_MATCHING = true;
